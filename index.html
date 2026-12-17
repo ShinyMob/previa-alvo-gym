@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Academia da Vila Arapuá | #ViraAlvo</title>
+<meta name="claude:search" content="Página de apresentação da Academia da Vila Arapuá, em São Paulo. Mostra o slogan #ViraAlvo, o endereço, os horários de funcionamento e um botão para ver os planos. Visual preto e laranja com um alvo como logotipo. Parecida com uma página de link na bio de academia.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0d10;--panel:#12171c;--line:#252c33;--text:#f5f5f5;--mute:#9aa4ad;--org:#ff7a00;--orgd:#e56a00;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Barlow,system-ui,sans-serif;line-height:1.5;overflow-x:hidden}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.brand{display:flex;align-items:center;gap:12px;font-family:Anton,Impact,sans-serif;font-size:20px;letter-spacing:.04em}
+.brand svg{width:40px;height:40px}
+.hero{position:relative;padding:56px 0 72px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(56px,11vw,128px);line-height:.92;margin:0 0 20px;text-transform:uppercase}
+h1 span{display:block;color:var(--org)}
+.lead{color:var(--mute);font-size:19px;max-width:42ch;margin:0 0 32px}
+.btn{display:inline-block;background:var(--org);color:#0a0d10;font-weight:600;font-size:18px;padding:16px 32px;border-radius:999px;text-decoration:none;transition:background .2s,transform .2s}
+.btn:hover{background:var(--orgd);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.target{width:100%;max-width:380px;justify-self:center;animation:spin 1.2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes spin{from{transform:scale(.4) rotate(-90deg);opacity:0}to{transform:none;opacity:1}}
+.info{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding-bottom:48px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px}
+.card h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:26px;color:var(--org);margin:0 0 12px}
+.card p{margin:0;font-size:18px}
+.hours{display:flex;justify-content:space-between;gap:16px;padding:6px 0;border-bottom:1px solid var(--line)}
+.hours:last-child{border:0}
+.hours b{font-weight:600}
+.cta{background:var(--org);color:#0a0d10;border-radius:24px;padding:48px 32px;text-align:center;margin-bottom:56px}
+.cta h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(32px,6vw,56px);margin:0 0 20px;text-transform:uppercase}
+.cta .btn{background:#0a0d10;color:var(--org)}
+.cta .btn:hover{background:#000}
+footer{color:var(--mute);text-align:center;padding:0 0 40px;font-size:15px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:24px}.target{max-width:240px;order:-1}.info{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.target{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand">
+<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#f5f5f5"/><circle cx="50" cy="50" r="36" fill="#0a0d10"/><circle cx="50" cy="50" r="25" fill="#f5f5f5"/><circle cx="50" cy="50" r="15" fill="#0a0d10"/><circle cx="50" cy="50" r="10" fill="#ff7a00"/></svg>
+Academia Vila Arapuá
+</div>
+</header>
+
+<section class="hero">
+<div>
+<h1>Vira<span>Alvo</span></h1>
+<p class="lead">Treine perto de casa, na Vila Arapuá, com horários que cabem na sua rotina.</p>
+<a class="btn" href="#planos">Confira nossos planos</a>
+</div>
+<svg class="target" viewBox="0 0 200 200" role="img" aria-label="Alvo, símbolo da academia">
+<circle cx="100" cy="100" r="96" fill="#f5f5f5"/><circle cx="100" cy="100" r="72" fill="#0a0d10"/><circle cx="100" cy="100" r="50" fill="#f5f5f5"/><circle cx="100" cy="100" r="30" fill="#0a0d10"/><circle cx="100" cy="100" r="20" fill="#ff7a00"/>
+</svg>
+</section>
+
+<section class="info">
+<div class="card">
+<h2>Onde estamos</h2>
+<p>Vila Arapuá, São Paulo - SP</p>
+</div>
+<div class="card">
+<h2>Horários</h2>
+<div class="hours"><span>Segunda a sexta</span><b>06h às 22h</b></div>
+<div class="hours"><span>Sábado</span><b>08h às 14h</b></div>
+</div>
+</section>
+
+<section class="cta" id="planos">
+<h2>Chegou a hora de acertar o alvo</h2>
+<a class="btn" href="#planos">Ver planos</a>
+</section>
+
+<footer>Academia da Vila Arapuá, SP · #ViraAlvo</footer>
+</div>
+</body>
+</html>
